@@ -1,0 +1,11 @@
+assets
+assets/css
+assets/css/style.css
+assets/images
+assets/images/banner.png
+assets/images/logo.png
+assets/js
+fichiers.txt
+index.html
+pages
+pages/about.html
